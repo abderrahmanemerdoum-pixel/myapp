@@ -1,6 +1,7 @@
 {
   "name": "Enafor Workers",
   "short_name": "Enafor",
+  "description": "تطبيق مجتمعي مستقل لتواصل العمال وتبادل المعلومات",
   "start_url": "/myapp/enafor_connect.html",
   "scope": "/myapp/",
   "display": "standalone",
@@ -8,9 +9,14 @@
   "theme_color": "#FFFFFF",
   "icons": [
     {
-      "src": "/myapp/image_a94c5d6c.jpg",
+      "src": "/myapp/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/myapp/icon.png",
       "sizes": "512x512",
-      "type": "image/jpeg",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
