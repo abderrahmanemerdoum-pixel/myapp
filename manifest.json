@@ -1,0 +1,17 @@
+{
+  "name": "Enafor Workers",
+  "short_name": "Enafor",
+  "start_url": "/myapp/enafor_connect.html",
+  "scope": "/myapp/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/myapp/image_a94c5d6c.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
