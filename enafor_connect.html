@@ -2190,7 +2190,8 @@
       const selEnd = active && typeof active.selectionEnd === "number" ? active.selectionEnd : null;
 
       const root = document.getElementById("app");
-      if (state.screen === "auth") root.innerHTML = renderAuthScreen();
+       if (state.screen === "main" && !currentUser()) state.screen = "auth";
+ if (state.screen === "auth") root.innerHTML = renderAuthScreen();
       else if (state.screen === "pending") root.innerHTML = renderPendingScreen();
       else root.innerHTML = renderMainApp();
 
